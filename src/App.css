@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +35,62 @@
   to {
     transform: rotate(360deg);
   }
+} 
+
+  */
+
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+  background-color: black;
+}
+
+.trending-section {
+  background-color: black;
+  padding: 40px 5%;
+  color: white;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.trending-section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.movie-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+} */
+
+
+.trending-section {
+  background-color: black;
+  color: white;
+  min-height: 100vh;
+  padding: 40px 5%;
+}
+
+.trending-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.movie-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
 }
